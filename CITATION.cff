@@ -16,8 +16,13 @@ authors:
     orcid: "https://orcid.org/0009-0006-3713-1276"
     email: 2024213241@bupt.cn
 version: 1.0.0
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24934866
 date-released: "2026-12-07"
 license: MIT
+repository-code: "https://github.com/karasawa506/e1-autoresearch-multiseed-30min"
+url: "https://doi.org/10.5281/zenodo.24934866"
 keywords:
   - language model pretraining
   - model scaling

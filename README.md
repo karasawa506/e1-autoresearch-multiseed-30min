@@ -1,6 +1,10 @@
 # Paired Multi-Seed 6- vs 8-Block Language-Model Comparison Under a Fixed 30-Minute Training Budget — Reproduction Package
 
-Companion data, logs, and analysis code for the manuscript **"A Paired Multi-Seed Comparison of 6- and 8-Block Language Models Under a Fixed 30-Minute Training Budget on a Consumer Laptop GPU"** (Zheyu Gu; prepared for CAICE 2027). This package corresponds to manuscript **v19.1** (the v19.1 manuscript edits were a reproducibility-wording fix and a 0.93%→0.92% denominator correction; the dataset, statistics, and conclusions are unchanged).
+Companion data, logs, and analysis code for the manuscript **"A Paired Multi-Seed Comparison of 6- and 8-Block Language Models Under a Fixed 30-Minute Training Budget on a Consumer Laptop GPU"** (Zheyu Gu; prepared for CAICE 2027). This package corresponds to manuscript **v19.2** (v19.1 corrected a reproducibility wording and a 0.93%→0.92% denominator; v19.2 replaced the data-availability sentence with this record's DOI. The dataset, statistics, and conclusions are unchanged).
+
+**Archived snapshot (DOI):** [10.5281/zenodo.24934866](https://doi.org/10.5281/zenodo.24934866) · **Repository:** <https://github.com/karasawa506/e1-autoresearch-multiseed-30min>
+
+The Zenodo record archives release **v1.0.0** of this package; this repository may carry later documentation-only updates.
 
 It reproduces every reported table value, paired test, confidence interval, sign interval, throughput figure, compute accounting input, and the two paper figures from the raw logs and CSVs. **No GPU and no training checkout are needed for analysis.**
 
@@ -184,7 +188,7 @@ The analysis above is fully self-contained. To re-run the eight trainings:
 
 ## 7. Data/code availability statement
 
-The parsed per-run CSVs, raw logs (including the LR probe), analysis/plotting code, and figures are maintained in this repository. The manuscript currently states that they are available from the corresponding author upon reasonable request and are being prepared for a public archive; the public repository URL, fork URL, and any archived identifier/DOI will be recorded here and in the camera-ready version once the repository and archive are published.
+The parsed per-run CSVs, raw logs (including the LR probe), analysis/plotting code, and figures are openly archived at Zenodo under DOI [10.5281/zenodo.24934866](https://doi.org/10.5281/zenodo.24934866) (release v1.0.0) and maintained at <https://github.com/karasawa506/e1-autoresearch-multiseed-30min>. Manuscript v19.2 cites the DOI in its Data and Code Availability statement.
 
 ## 8. Contact
 
