@@ -1,0 +1,33 @@
+{
+  "title": "Paired multi-seed comparison of 6- and 8-block language models under a fixed 30-minute training budget: data, logs, and analysis code",
+  "upload_type": "dataset",
+  "description": "<p>Raw training logs, parsed CSVs, exact model geometry, and analysis/plotting code for a paired four-seed comparison of a 6-block (26.3M parameters, width 384, 3 heads) and an 8-block (50.3M parameters, width 512, 4 heads) decoder-only language model, each trained from scratch for a fixed 1800-s timer on a single 8&nbsp;GB consumer laptop GPU (RTX 4060, WSL2).</p><p>Contents: the eight paired training logs (four seeds x two specifications, including the archived seed-42 pair), the exploratory single-seed learning-rate probe, parsed per-run and per-seed CSVs, <code>model_geometry.json</code> with the exact parameter counts and the code's FLOPs-per-token constants, <code>compute_accounting.csv</code> (ND, 6ND, D/N, code-FLOP ratio), the two scripts that regenerate every table value and both manuscript figures, and the two figures.</p><p>Headline numbers reproducible from this record: paired mean difference bpb(d8)-bpb(d6) = -0.009934 (SD 0.002393, SE 0.001196); paired t(3) = -8.303, two-sided p = 0.00366 under normality; exact two-sided Wilcoxon p = 0.125 (smallest attainable at n=4); 4/4 sign concordance with exact Clopper-Pearson 95% interval [0.3976, 1.0000]; parameter-token products 8.84e15 vs 8.90e15 (+0.64%) at equal wall clock.</p><p>Code is MIT-licensed; data, logs, figures, and documentation are CC BY 4.0. The upstream training framework (karpathy/autoresearch) is not redistributed because its pinned tree carries no license; the exact upstream commit and the local experiment commit are recorded in <code>ENVIRONMENT.md</code>.</p>",
+  "creators": [
+    {
+      "name": "Gu, Zheyu",
+      "affiliation": "Beijing University of Posts and Telecommunications",
+      "orcid": "0009-0006-3713-1276"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "language model pretraining",
+    "model scaling",
+    "model capacity",
+    "training-time budget",
+    "consumer GPU",
+    "seed variance",
+    "paired statistics",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/REPLACE_WITH_OWNER/e1-autoresearch-multiseed-30min",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Corresponds to manuscript v19.1 (prepared for CAICE 2027). No GPU is needed to re-run the analysis: both scripts read the shipped logs and CSVs."
+}

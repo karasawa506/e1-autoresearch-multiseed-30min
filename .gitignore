@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.pt
+*.pth
+*.ckpt
+data/shards/
+data/**/*.bin
+.DS_Store
+Thumbs.db

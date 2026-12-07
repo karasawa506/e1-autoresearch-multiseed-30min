@@ -1,0 +1,7 @@
+# Dependencies for the analysis/parsing scripts in scripts/.
+# The training environment is separate and is documented in ENVIRONMENT.md;
+# its authoritative lockfile is the upstream project's uv.lock.
+numpy>=2.2.6
+pandas>=2.3.3
+scipy>=1.11
+matplotlib>=3.10.8

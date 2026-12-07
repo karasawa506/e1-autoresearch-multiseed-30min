@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "description": "Depth-indexed model geometry and exact parameter/FLOP constants for the d6/d8 fixed-budget study. The training logs print only the rounded one-decimal value num_params_M and an 'Estimated FLOPs per token' line; this file records the exact totals in machine-readable form so the ND compute accounting is reproducible without trusting prose. Values come from the training checkout at upstream commit 228791f plus local experiment commit ab03039 (train.py).",
+  "vocab_size": 8192,
+  "sequence_length": 2048,
+  "aspect_ratio": 64,
+  "head_dim": 128,
+  "width_round_multiple": 128,
+  "width_rule": "n_embd = ceil(depth * 64 / 128) * 128; n_head = n_kv_head = n_embd / 128",
+  "window_pattern": "SSSL",
+  "embeddings_tied": false,
+  "embeddings_note": "transformer.wte (V*d token embedding) and lm_head (d*V unembedding) are separate nn.Embedding/nn.Linear weights with different initialization std; no weight tying is performed.",
+  "params_total_definition": "GPT.num_scaling_params()['total'] = wte + value_embeds + lm_head + transformer_matrices + scalars, where value_embeds are per-layer V*kv_dim embeddings on the layers selected by has_ve() and scalars are resid_lambdas + x0_lambdas (2*n_layer). The log line 'num_params_M' is this total divided by 1e6 and rounded to one decimal (train.py prints {num_params/1e6:.1f}).",
+  "flops_per_token_definition": "GPT.estimate_flops(): 6*(nparams - wte - value_embeds - scalars) + sum over layers of 12*n_head*head_dim*effective_window_length. This excludes token/value embedding lookup and per-layer scalars from the 6ND term but includes attention matmuls; the printed value has ~6 significant digits. It is a different accounting boundary from the textbook 6*N*D over every parameter, so its absolute total is smaller; the d8/d6 ratio (~1.05) is the quantity quoted in the paper.",
+  "configs": [
+    {
+      "depth": 6,
+      "n_layer": 6,
+      "n_embd": 384,
+      "n_head": 3,
+      "n_kv_head": 3,
+      "params_exact": 26345772,
+      "flops_per_token_estimated": 1.203258e8,
+      "example_log": "logs/long30_d6.log"
+    },
+    {
+      "depth": 8,
+      "n_layer": 8,
+      "n_embd": 512,
+      "n_head": 4,
+      "n_kv_head": 4,
+      "params_exact": 50332176,
+      "flops_per_token_estimated": 2.390784e8,
+      "example_log": "logs/long30_d8.log"
+    }
+  ]
+}

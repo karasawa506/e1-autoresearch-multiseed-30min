@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below (and see the Zenodo DOI once minted)."
+type: software
+title: "Paired multi-seed 6- vs 8-block language-model comparison under a fixed 30-minute training budget: data, logs, and analysis code"
+abstract: >-
+  Raw training logs, parsed CSVs, exact model geometry, and analysis/plotting
+  scripts for a paired four-seed comparison of a 6-block (26.3M, width 384,
+  3 heads) and an 8-block (50.3M, width 512, 4 heads) decoder-only language
+  model trained for a fixed 1800-s timer on one 8 GB consumer laptop GPU.
+  Includes the Clopper-Pearson sign interval, the exact-parameter compute
+  accounting (ND, 6ND, D/N), and the two manuscript figures.
+authors:
+  - family-names: Gu
+    given-names: Zheyu
+    affiliation: "Beijing University of Posts and Telecommunications, Beijing 100876, China"
+    orcid: "https://orcid.org/0009-0006-3713-1276"
+    email: 2024213241@bupt.cn
+version: 1.0.0
+date-released: "2026-12-07"
+license: MIT
+keywords:
+  - language model pretraining
+  - model scaling
+  - model capacity
+  - training-time budget
+  - consumer GPU
+  - seed variance
+  - paired statistics
+  - reproducibility
