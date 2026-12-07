@@ -1,6 +1,6 @@
 # Paired Multi-Seed 6- vs 8-Block Language-Model Comparison Under a Fixed 30-Minute Training Budget — Reproduction Package
 
-Companion data, logs, and analysis code for the manuscript **"Training 6- and 8-Block Language Models for 30 Minutes on a Consumer GPU"** (Zheyu Gu; prepared for CAICE 2027). This package corresponds to manuscript **v19.2** (v19.1 corrected a reproducibility wording and a 0.93%→0.92% denominator; v19.2 replaced the data-availability sentence with this record's DOI. The dataset, statistics, and conclusions are unchanged).
+Companion data, logs, and analysis code for the manuscript **"A Paired Multi-Seed Comparison of 6- and 8-Block Language Models Under a Fixed 30-Minute Training Budget on a Consumer Laptop GPU"** (Zheyu Gu; prepared for CAICE 2027). This package corresponds to manuscript **v19.2** (v19.1 corrected a reproducibility wording and a 0.93%→0.92% denominator; v19.2 replaced the data-availability sentence with this record's DOI. The dataset, statistics, and conclusions are unchanged).
 
 **Archived snapshot (DOI):** [10.5281/zenodo.24934866](https://doi.org/10.5281/zenodo.24934866) · **Repository:** <https://github.com/karasawa506/e1-autoresearch-multiseed-30min>
 
